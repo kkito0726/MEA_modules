@@ -170,8 +170,8 @@ def plot_peaks(
     peak_color_index = 0
     for peak_index in peak_indexes:
         peaks = peak_index[ch]
-        peaks = peaks[start_frame < peaks]
-        peaks = peaks[peaks < end_frame]
+        # ピーク番号はデータ全体での番号なので、切り出した x, y の番号に揃える
+        peaks = peaks[(start_frame <= peaks) & (peaks < end_frame)] - start_frame
         plt.plot(x[peaks], y[peaks], ".", color=peak_color[peak_color_index])
 
         peak_color_index += 1

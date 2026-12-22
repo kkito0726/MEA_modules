@@ -262,8 +262,7 @@ pip install git+https://github.com/kkito0726/MEA_modules.git
 最新版へアップデートする場合：
 
 ```bash
-pip uninstall pyMEA -y
-pip install git+https://github.com/kkito0726/MEA_modules.git
+pip install -U git+https://github.com/kkito0726/MEA_modules.git
 ```
 
 <div class="tip">

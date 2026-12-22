@@ -53,8 +53,13 @@ pip install git+https://github.com/kkito0726/MEA_modules.git
 アップデートする場合は以下のコマンドを実行する
 
 ```bash
-pip uninstall pyMEA -y
-pip install git+https://github.com/kkito0726/MEA_modules.git
+pip install -U git+https://github.com/kkito0726/MEA_modules.git
+```
+
+pip は `setup.py` のバージョンで更新の要否を判断するため、バージョンが変わっていない場合は更新されない。バージョンに関係なく最新版を入れ直す場合は以下を実行する (`--no-deps` は依存パッケージの再インストールを省くオプション)
+
+```bash
+pip install -U --force-reinstall --no-deps git+https://github.com/kkito0726/MEA_modules.git
 ```
 
 ---
